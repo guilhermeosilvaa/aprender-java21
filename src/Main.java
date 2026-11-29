@@ -1,11 +1,18 @@
+import java.util.Scanner;
+
 public class Main {
+
+    private final static String WELCOME_MESSAGE = "Ola, informe seu nome ";
 
     public static void main(String[] args) {
 
-        String msg = "Progamo em ";
-        System.out.println("Hello World");
-        System.out.println(msg + args[0]);
-        System.out.println("Precisamo de uma:" + args[1]);
+        Scanner scanner = new Scanner(System.in);
+        System.out.println(WELCOME_MESSAGE);
+        String name = scanner.next();
+        System.out.println("Ola, sua idade ");
+        int age = scanner.nextInt();
+
+        System.out.println("Seu nome é, " + name + " e sua idade é " + age + " anos");
 
     }
 
