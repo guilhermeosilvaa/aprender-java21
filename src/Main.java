@@ -6,11 +6,11 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Scanner scanner = new Scanner(System.in);
+        var scanner = new Scanner(System.in); // importação no java.util dos pacotes
         System.out.println(WELCOME_MESSAGE);
-        String name = scanner.next();
+        var name = scanner.next();
         System.out.println("Ola, sua idade ");
-        int age = scanner.nextInt();
+        var age = scanner.nextInt();
 
         System.out.println("Seu nome é, " + name + " e sua idade é " + age + " anos");
 
